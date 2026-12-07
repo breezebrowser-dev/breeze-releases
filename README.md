@@ -14,7 +14,7 @@ Built-in ad &amp; popup blocking · Dual captions · Dark Incognito · Privacy-f
 </p>
 
 <p>
-  <a href="https://github.com/sungminflut/breeze-releases/releases/latest"><img src="https://img.shields.io/github/v/release/sungminflut/breeze-releases?style=flat-square&label=Latest%20Release&color=2563eb" alt="Latest Release"></a>
+  <a href="https://github.com/breezebrowser-dev/breeze-releases/releases/latest"><img src="https://img.shields.io/github/v/release/breezebrowser-dev/breeze-releases?style=flat-square&label=Latest%20Release&color=2563eb" alt="Latest Release"></a>
   <a href="https://apps.microsoft.com/detail/9PMNM7G1244B"><img src="https://img.shields.io/badge/Microsoft%20Store-9PMNM7G1244B-0078D4?style=flat-square" alt="Microsoft Store"></a>
   <img src="https://img.shields.io/badge/Languages-9%20Languages-0f766e?style=flat-square" alt="9 Languages">
   <img src="https://img.shields.io/badge/Platforms-macOS%20%C2%B7%20Windows%20%C2%B7%20Android-1f2937?style=flat-square" alt="Platforms">
@@ -29,12 +29,12 @@ Built-in ad &amp; popup blocking · Dual captions · Dark Incognito · Privacy-f
 | Platform | Requirements | Download | Notes |
 | :--- | :--- | :--- | :--- |
 | **Windows (Recommended)** | Windows 10 / 11 (x64 &amp; ARM64) | [**Get from Microsoft Store**](https://apps.microsoft.com/detail/9PMNM7G1244B) | Signed by Microsoft · Auto-updates |
-| **macOS (Universal)** | Apple Silicon (M1–M4) &amp; Intel | [**Breeze-mac-universal.dmg**](https://github.com/sungminflut/breeze-releases/releases/latest/download/Breeze-mac-universal.dmg) | 218 MB · In-app updater |
-| **Windows Standalone** | Windows 10 / 11 | [**x64 (.exe)**](https://github.com/sungminflut/breeze-releases/releases/latest/download/Breeze-win-x64.exe) · [**ARM64 (.exe)**](https://github.com/sungminflut/breeze-releases/releases/latest/download/Breeze-win-arm64.exe) | 120 MB / 115 MB |
-| **Android** | Android 10+ (API 29+) | [**breeze.apk**](https://github.com/sungminflut/breeze-releases/releases/latest/download/breeze.apk) | 10.4 MB · Signed APK |
+| **macOS (Universal)** | Apple Silicon (M1–M4) &amp; Intel | [**Breeze-mac-universal.dmg**](https://github.com/breezebrowser-dev/breeze-releases/releases/latest/download/Breeze-mac-universal.dmg) | 218 MB · In-app updater |
+| **Windows Standalone** | Windows 10 / 11 | [**x64 (.exe)**](https://github.com/breezebrowser-dev/breeze-releases/releases/latest/download/Breeze-win-x64.exe) · [**ARM64 (.exe)**](https://github.com/breezebrowser-dev/breeze-releases/releases/latest/download/Breeze-win-arm64.exe) | 120 MB / 115 MB |
+| **Android** | Android 10+ (API 29+) | [**breeze.apk**](https://github.com/breezebrowser-dev/breeze-releases/releases/latest/download/breeze.apk) | 10.4 MB · Signed APK |
 | **iOS** | iPhone &amp; iPad | *Coming soon to App Store* | Shares the same Google account credits |
 
-> Verify every installer with [`SHA256SUMS.txt`](https://github.com/sungminflut/breeze-releases/releases/latest/download/SHA256SUMS.txt). First-run OS guides (macOS Gatekeeper, Windows SmartScreen, Android APK) are documented at [breezebrowser.app/support](https://breezebrowser.app/support).
+> Verify every installer with [`SHA256SUMS.txt`](https://github.com/breezebrowser-dev/breeze-releases/releases/latest/download/SHA256SUMS.txt). First-run OS guides (macOS Gatekeeper, Windows SmartScreen, Android APK) are documented at [breezebrowser.app/support](https://breezebrowser.app/support).
 
 ---
 
@@ -54,5 +54,5 @@ Built-in ad &amp; popup blocking · Dual captions · Dark Incognito · Privacy-f
 - **Website (9 Languages):** [breezebrowser.app](https://breezebrowser.app/) · [한국어](https://breezebrowser.app/ko/) · [日本語](https://breezebrowser.app/ja/)
 - **Comparison:** [Breeze Browser vs Chrome Subtitle Extensions](https://breezebrowser.app/vs/chrome-subtitle-extensions) ([한국어](https://breezebrowser.app/ko/vs/chrome-subtitle-extensions) · [日本語](https://breezebrowser.app/ja/vs/chrome-subtitle-extensions))
 - **Guides:** [How to Watch Foreign Web Videos with Live Subtitles](https://breezebrowser.app/guides/live-subtitles-foreign-videos) · [Japanese Videos with Real-Time Subtitles](https://breezebrowser.app/guides/japanese-video-subtitles)
-- **Bug Reports &amp; Feedback:** [GitHub Issues](https://github.com/sungminflut/breeze-releases/issues/new) · `support@breezebrowser.app`
+- **Bug Reports &amp; Feedback:** [GitHub Issues](https://github.com/breezebrowser-dev/breeze-releases/issues/new) · `support@breezebrowser.app`
 - **Legal:** [Privacy Policy](https://breezebrowser.app/privacy) · [Terms of Service](https://breezebrowser.app/terms) · [Refund Policy](https://breezebrowser.app/refund)
